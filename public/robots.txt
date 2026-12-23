@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pb7-learniverse.vercel.app/sitemap.xml
